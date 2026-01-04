@@ -1,0 +1,5 @@
+Moves:23
+Target:30
+Sum:9
+m:10
+n:10
